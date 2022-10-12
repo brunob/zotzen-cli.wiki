@@ -1,6 +1,6 @@
-## Step by step guide to get DOI for a zotero collection
+Step by step guide to get DOI for a zotero collection
 
-Get zotero IDs of the collection using zoter-cli & jq
+Get zotero items ID of the collection using zoter-cli & jq
 
 `node bin/zotero-cli.js items --collection G534867G --top | jq -r '[.[] .key] | join(" ")'`
 
@@ -33,3 +33,17 @@ Template `mciro2020.json` to fill data of the conference & papers on zenodo :
   "conference_url": "https://micro2020.sciencesconf.org/"
 }
 ```
+
+Run these zotzen commands :
+
+```
+node zotzen.js IAZCA5BJ 6T8S3HU2 --show --sync
+node zotzen.js IAZCA5BJ 6T8S3HU2 --getdoi --template micro2020.json
+node zotzen.js IAZCA5BJ 6T8S3HU2 --show --sync
+node zotzen.js IAZCA5BJ 6T8S3HU2 --show --push
+node zotzen.js IAZCA5BJ 6T8S3HU2 --show --publish
+```
+
+Or all in one :
+
+`node zotzen.js IAZCA5BJ 6T8S3HU2 --show --sync --getdoi --template micro2020.json --sync --push --publish`
