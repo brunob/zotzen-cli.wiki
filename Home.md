@@ -1,0 +1,35 @@
+## Step by step guide to get DOI for a zotero collection
+
+Get zotero IDs of the collection using zoter-cli & jq
+
+`node bin/zotero-cli.js items --collection G534867G --top | jq -r '[.[] .key] | join(" ")'`
+
+Template `mciro2020.json` to fill data of the conference & papers on zenodo :
+
+```json
+{
+  "description": "",
+  "related_identifiers": [
+    {
+      "identifier": "zotero://abcd",
+      "relation": "isAlternateIdentifier",
+      "resource_type": "other",
+      "scheme": "url"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "micro"
+    }
+  ],
+  "access_right": "open",
+  "license": "cc-by-nc-sa-4.0",
+  "upload_type": "publication",
+  "publication_type": "conferencepaper",
+  "notes": "Edited by MSFS-WNICBR",
+  "conference_title": "MICRO 2020, Knowledge and Responsabilities",
+  "conference_place": "Online",
+  "conference_dates": "23-27 November 2020",
+  "conference_url": "https://micro2020.sciencesconf.org/"
+}
+```
