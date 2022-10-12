@@ -1,5 +1,3 @@
-Step by step guide to get DOI for a zotero collection
-
 Get zotero items ID of the collection using zoter-cli & jq
 
 `node bin/zotero-cli.js items --collection G534867G --top | jq -r '[.[] .key] | join(" ")'`
