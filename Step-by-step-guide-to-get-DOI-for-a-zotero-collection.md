@@ -38,10 +38,10 @@ Run these zotzen commands :
 node zotzen.js IAZCA5BJ 6T8S3HU2 --show --sync
 node zotzen.js IAZCA5BJ 6T8S3HU2 --getdoi --template micro2020.json
 node zotzen.js IAZCA5BJ 6T8S3HU2 --show --sync
-node zotzen.js IAZCA5BJ 6T8S3HU2 --show --push
+node zotzen.js IAZCA5BJ 6T8S3HU2 --show --pushurl
 node zotzen.js IAZCA5BJ 6T8S3HU2 --show --publish
 ```
 
 Or all in one :
 
-`node zotzen.js IAZCA5BJ 6T8S3HU2 --show --sync --getdoi --template micro2020.json --sync --push --publish`
+`node zotzen.js IAZCA5BJ 6T8S3HU2 --show --sync --getdoi --template micro2020.json --sync --pushurl --publish`
