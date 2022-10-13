@@ -24,7 +24,7 @@ Template `mciro2020.json` to fill data of the conference & papers on zenodo :
   "license": "cc-by-nc-sa-4.0",
   "upload_type": "publication",
   "publication_type": "conferencepaper",
-  "notes": "Edited by MSFS-WNICBR",
+  "notes": "In MICRO 2020, Fate and Impacts of Microplastics: Knowledge and Responsibilities",
   "conference_title": "MICRO 2020, Knowledge and Responsabilities",
   "conference_place": "Online",
   "conference_dates": "23-27 November 2020",
