@@ -49,7 +49,7 @@ Or all in one :
 
 ***
 
-Template `mciro2020.json` to fill data of the conference & papers on zenodo :
+Template `mciro2022.json` to fill data of the conference & papers on zenodo :
 
 ```json
 {
