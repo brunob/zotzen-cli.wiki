@@ -1,4 +1,4 @@
-Get zotero items ID of the collection using zoter-cli & jq
+Get zotero items ID of the collection using zotero-cli & jq
 
 `node bin/zotero-cli.js items --collection G534867G --top | jq -r '[.[] .key] | join(" ")'`
 
